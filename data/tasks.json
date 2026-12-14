@@ -108,7 +108,7 @@
     "subject": "Software Engineering",
     "deadline": "2026-12-19",
     "priority": "high",
-    "done": false,
+    "done": true,
     "tags": [
       "project",
       "team"

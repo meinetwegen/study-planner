@@ -126,5 +126,161 @@
       "ielts"
     ],
     "estimateHours": 2
+  },
+  {
+    "id": "edca7bba-7f5c-44d9-87cd-01f932ca6f1f",
+    "title": "Solve linear algebra homework 6",
+    "subject": "Calculus",
+    "deadline": "2026-12-21",
+    "priority": "medium",
+    "done": false,
+    "tags": [
+      "homework",
+      "matrices"
+    ],
+    "estimateHours": 2.5
+  },
+  {
+    "id": "859575a0-2b73-4c80-8430-997ecb715c8e",
+    "title": "Write unit tests for the task service",
+    "subject": "Web Technologies",
+    "deadline": "2026-12-23",
+    "priority": "high",
+    "done": false,
+    "tags": [
+      "testing",
+      "node"
+    ],
+    "estimateHours": 5
+  },
+  {
+    "id": "2cc3c01f-1ea3-410f-8581-626230a9f886",
+    "title": "Review sorting algorithms for the midterm",
+    "subject": "Algorithms",
+    "deadline": "2026-12-17",
+    "priority": "high",
+    "done": false,
+    "tags": [
+      "exam",
+      "revision"
+    ],
+    "estimateHours": 4
+  },
+  {
+    "id": "d1c1ad9e-28aa-40b5-bf39-9246935a6028",
+    "title": "Memorize 40 IELTS vocabulary words",
+    "subject": "English",
+    "deadline": "2026-12-19",
+    "priority": "low",
+    "done": false,
+    "tags": [
+      "ielts",
+      "vocabulary"
+    ],
+    "estimateHours": 1.5
+  },
+  {
+    "id": "495c699a-9e85-4b23-b61c-42a37ca2ca77",
+    "title": "Process scheduling lab: round robin",
+    "subject": "Operating Systems",
+    "deadline": "2026-12-24",
+    "priority": "medium",
+    "done": false,
+    "tags": [
+      "lab",
+      "scheduling"
+    ],
+    "estimateHours": 3
+  },
+  {
+    "id": "1192f62e-b378-402e-8516-0c98cec740e1",
+    "title": "Normalize the library database to 3NF",
+    "subject": "Databases",
+    "deadline": "2026-12-26",
+    "priority": "medium",
+    "done": false,
+    "tags": [
+      "homework",
+      "sql"
+    ],
+    "estimateHours": 3
+  },
+  {
+    "id": "e4613185-1dba-419a-b157-f0c7d6f902ea",
+    "title": "Draw UML class diagram for the course project",
+    "subject": "Software Engineering",
+    "deadline": "2026-12-13",
+    "priority": "medium",
+    "done": true,
+    "tags": [
+      "project",
+      "uml"
+    ],
+    "estimateHours": 2
+  },
+  {
+    "id": "c67ef0f1-45d6-4461-b98c-1221f800c051",
+    "title": "Prove properties of graph coloring",
+    "subject": "Discrete Mathematics",
+    "deadline": "2026-12-29",
+    "priority": "high",
+    "done": false,
+    "tags": [
+      "proofs",
+      "graphs"
+    ],
+    "estimateHours": 4.5
+  },
+  {
+    "id": "5e393ab7-463f-4a87-aeaa-e6ffc5067b24",
+    "title": "Physics lab report: pendulum experiment",
+    "subject": "Physics",
+    "deadline": "2026-12-16",
+    "priority": "medium",
+    "done": false,
+    "tags": [
+      "lab",
+      "report"
+    ],
+    "estimateHours": 3.5
+  },
+  {
+    "id": "3ae16930-9dbd-4499-b372-c1e31578ce42",
+    "title": "Prepare a 5-minute English presentation",
+    "subject": "English",
+    "deadline": "2027-01-05",
+    "priority": "low",
+    "done": false,
+    "tags": [
+      "presentation",
+      "speaking"
+    ],
+    "estimateHours": 2
+  },
+  {
+    "id": "a06e536f-d518-4882-996d-f154c4633b27",
+    "title": "Study chapter 8: memory management",
+    "subject": "Operating Systems",
+    "deadline": "2026-12-09",
+    "priority": "low",
+    "done": true,
+    "tags": [
+      "reading"
+    ],
+    "estimateHours": 2.5
+  },
+  {
+    "id": "675f5456-7d87-4b91-95e8-959f3868b3e4",
+    "title": "Prepare for the Databases final exam",
+    "subject": "Databases",
+    "deadline": "2027-01-12",
+    "priority": "high",
+    "done": false,
+    "tags": [
+      "exam",
+      "sql",
+      "revision"
+    ],
+    "estimateHours": 10
   }
 ]
